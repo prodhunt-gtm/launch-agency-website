@@ -1,4 +1,4 @@
-// LaunchMate website configuration.
+// LaunchPH website configuration.
 // Calendly strategy-call booking page.
 const BOOKING_URL = "https://calendly.com/pulkitaggarwal0123/30min";
 const WHATSAPP_NUMBER = "918295647903"; // Original contact number; country code, no + or spaces.
@@ -176,7 +176,7 @@ if (yearElement) yearElement.textContent = new Date().getFullYear();
     context.setTransform(ratio,0,0,ratio,0,0);
     context.clearRect(0,0,w,h);
 
-    // Muted layered relief, styled to match LaunchMate's existing cream and orange palette.
+    // Muted layered relief, styled to match LaunchPH's existing cream and orange palette.
     const haze = context.createLinearGradient(0,0,0,h);
     haze.addColorStop(0,"#fdf3e9");
     haze.addColorStop(1,"#e9c4a9");

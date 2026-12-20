@@ -155,7 +155,7 @@ a{text-decoration:none;color:inherit}
 @media(max-width:720px){.announcement-right{display:none}.header{height:65px}.menu-toggle{display:block}.nav{display:none;position:absolute;top:65px;left:0;right:0;background:white;padding:20px 6%;border-bottom:1px solid #eee;flex-direction:column;align-items:flex-start;gap:18px}.nav.open{display:flex}.hero{grid-template-columns:1fr;padding:55px 6% 45px;min-height:unset}.hero h1{letter-spacing:-2.5px}.hero-visual{min-height:330px;margin-top:15px}.hero-orbit{width:300px;height:300px}.launch-card{padding:19px}.floating-label{font-size:10px}.label-top{right:0}.label-bottom{left:0}.trust-strip{gap:12px;font-size:9px}.section{padding:60px 6%}.comparison-grid,.testimonial-grid,.results-grid,.pricing-grid{grid-template-columns:1fr}.compare-card p{min-height:unset}.services-grid{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:1fr 1fr}.network-section{grid-template-columns:1fr}.network-visual{height:300px;min-height:unset}.network-game{padding:15px 12px}.slot-one{top:3px}.slot-three,.slot-four{bottom:3px}.slot-two{right:5px}.slot-five{left:5px}.orbit-ring-outer{width:265px;height:265px}.network-lines{width:230px;height:230px}.booking-grid{grid-template-columns:1fr}.section-heading h2,.network-content h2,.guarantee-box h2,.booking-copy h2{letter-spacing:-1.2px}.footer-bottom{flex-direction:column}}
 @media(max-width:430px){.services-grid,.process-grid{grid-template-columns:1fr}.hero-actions .button{width:100%}.dashboard-bottom{gap:10px}.mini-stat span{font-size:8px}.booking-actions .button{width:100%}}
 
-/* LaunchMate copy update: preserve the existing visual system. */
+/* LaunchPH copy update: preserve the existing visual system. */
 [hidden]{display:none!important}
 html{scroll-padding-top:90px}
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--orange-dark);outline-offset:4px}
@@ -223,8 +223,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 
 /* History, launch journey and post-launch SEO */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.proof-source{font-size:11px;color:#777;line-height:1.5;margin-top:11px;max-width:540px}
-.proof-source a{text-decoration:underline;text-underline-offset:3px}
 .history-preview{transform:none;padding:24px}
 .history-preview .launch-card-head{margin-bottom:18px}
 .history-preview h3{font-size:23px;line-height:1.2;letter-spacing:-.6px}
